@@ -1,0 +1,27 @@
+task3/
+├── manage.py                 # Утилита управления Django
+├── requirements.txt          # Зависимости проекта
+├── .gitignore               # Игнорируемые файлы для Git
+├── README.md                # Документация
+├── myproject/               # Пакет настроек проекта
+│   ├── __init__.py
+│   ├── settings.py          # Глобальные настройки
+│   ├── urls.py              # Корневые маршруты
+│   └── wsgi.py              # WSGI-точка входа
+├── greeting/                # Основное приложение
+│   ├── __init__.py
+│   ├── admin.py             # Регистрация моделей в админке
+│   ├── apps.py              # Конфигурация приложения
+│   ├── models.py            # Модель UserName
+│   ├── views.py             # Представления (views)
+│   ├── forms.py             # Форма NameForm
+│   ├── urls.py              # Маршруты приложения
+│   ├── tests.py             # Тесты
+│   ├── templates/           # HTML-шаблоны
+│   │   └── greeting/
+│   │       └── index.html   # Главная страница
+│   └── static/              # Статические файлы
+│       └── greeting/
+│           └── css/
+│               └── style.css # Стили
+└── db.sqlite3               # Файл базы данных (создаётся после миграций)

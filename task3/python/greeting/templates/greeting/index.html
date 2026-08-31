@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приветствие</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'greeting/css/style.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h1>Добро пожаловать!</h1>
+        <p>Введите ваше имя, чтобы получить персонализированное приветствие</p>
+
+        {% if greeting %}
+            <div class="greeting-box">
+                <p class="greeting">{{ greeting }}</p>
+            </div>
+        {% endif %}
+
+        <form method="post" class="name-form">
+            {% csrf_token %}
+            <div class="form-group">
+                {{ form.name.label_tag }}
+                {{ form.name }}
+                {% if form.name.errors %}
+                    <div class="error-message">
+                        {% for error in form.name.errors %}
+                            <p>{{ error }}</p>
+                        {% endfor %}
+                    </div>
+                {% endif %}
+            </div>
+            <button type="submit" class="submit-btn">Отправить</button>
+        </form>
+
+        <footer>
+            <small>© 2026 Приветственное приложение</small>
+        </footer>
+    </div>
+</body>
+</html>

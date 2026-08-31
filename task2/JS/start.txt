@@ -1,0 +1,2 @@
+для запуска
+counter-app\index.html

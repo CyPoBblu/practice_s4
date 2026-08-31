@@ -1,0 +1,2 @@
+для запуска
+python main.py

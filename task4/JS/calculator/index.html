@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерактивный калькулятор</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🧮 Калькулятор</h1>
+        
+        <div class="calculator">
+            <div class="input-group">
+                <label for="num1">Число 1:</label>
+                <input type="text" id="num1" placeholder="Введите число" autofocus>
+            </div>
+            
+            <div class="input-group">
+                <label for="num2">Число 2:</label>
+                <input type="text" id="num2" placeholder="Введите число">
+            </div>
+            
+            <div class="button-group">
+                <button class="btn btn-sum" data-operation="sum">➕ Сумма</button>
+                <button class="btn btn-sub" data-operation="subtract">➖ Разность</button>
+                <button class="btn btn-mul" data-operation="multiply">✖️ Произведение</button>
+                <button class="btn btn-div" data-operation="divide">➗ Деление</button>
+            </div>
+            
+            <div class="result-group">
+                <label for="result">Результат:</label>
+                <div id="result" class="result-display">0</div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/validators.js"></script>
+    <script src="js/calculator.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

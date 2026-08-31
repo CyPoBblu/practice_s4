@@ -1,0 +1,2 @@
+для сборки
+g++ -std=c++17 -Wall -Wextra -Wpedantic -fexec-charset=UTF-8 main.cpp date_utils.cpp star_display.cpp color_utils.cpp -o birthday.exe

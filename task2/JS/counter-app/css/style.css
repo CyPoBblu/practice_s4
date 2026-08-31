@@ -1,0 +1,118 @@
+/* Общие сбросы */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /*градиент: розово-фиолетовый */
+  background: linear-gradient(135deg, #d8b4fe, #fbc2eb);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(6px);
+  padding: 2.5rem 3rem;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.8rem;
+  min-width: 300px;
+}
+
+/* Окошко результата */
+.result-display {
+  font-size: 4rem;
+  font-weight: 700;
+  background: #ffffff;
+  padding: 0.3rem 1.5rem;
+  border-radius: 12px;
+  display: inline-block;
+  min-width: 120px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  /* Начальный цвет (красный для 0) */
+  background-color: #ff4d4d;
+  /* Анимация плавной смены цвета */
+  transition: background-color 0.25s ease, transform 0.15s ease;
+}
+
+/* Кнопки */
+.controls {
+  display: flex;
+  gap: 2rem;
+}
+
+.btn {
+  font-size: 2.5rem;
+  font-weight: 700;
+  width: 70px;
+  height: 70px;
+  border: none;
+  border-radius: 5px; /* строго 5px */
+  cursor: pointer;
+  color: white;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Анимация при нажатии */
+  transition: transform 0.1s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.92);
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: scale(0.95);
+  box-shadow: none;
+}
+
+.btn-plus {
+  background: linear-gradient(145deg, #43e97b, #38f9d7); /* мягкий зелёно-бирюзовый */
+}
+
+.btn-minus {
+  background: linear-gradient(145deg, #fa709a, #fee140); /* розово-жёлтый */
+}
+
+/* Экстремальное сообщение */
+.extreme-message {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 0.6rem 1.2rem;
+  border-radius: 30px;
+  text-align: center;
+  min-height: 3.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Анимация появления */
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  opacity: 0;
+  transform: translateY(10px);
+  pointer-events: none;
+}
+
+.extreme-message.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.extreme-message.hidden {
+  opacity: 0;
+  transform: translateY(10px);
+}
